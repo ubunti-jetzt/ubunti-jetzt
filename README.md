@@ -22,7 +22,7 @@ Ubunti.jetzt is the self-built universe of Ubunti (Matthias): a website, interac
 
 ## Services built on the site
 
-- **Dein Weg mit Ubunti**: accompaniment in steps (get-to-know call of 30 minutes, exploration phase, intensive accompaniment, long-term accompaniment).
+- **[Dein Weg mit Ubunti](https://ubunti.jetzt/start.html)**: accompaniment in steps (get-to-know call of 30 minutes, exploration phase, intensive accompaniment, long-term accompaniment).
 - **Schwangerschaft · Verbindung** (DE) / **Pregnancy · Connection** (EN): connection with the child in the womb or with the being who wants to come, package of 3 sessions after a 15-minute get-to-know call.
 - **Booking system** (`/buchung/`): free slots from the Posteo calendar (CalDAV), booking with confirmation mail and iCal file, cancellation link, reminder mail, rate limits, anonymised IP addresses, deletion of past bookings after 30 days.
 - **Qualitätennetzwerk** (`netzwerk.ubunti.jetzt`): a self-written world map of people and their abilities, filter by first name, place and ability, secret personal links, avatar upload, admin page, DE and EN.
@@ -67,7 +67,7 @@ Ubunti.jetzt ist das selbst gebaute Universum von Ubunti (Matthias): eine Websit
 
 ## Angebote auf der Website
 
-- **Dein Weg mit Ubunti**: Begleitung in Schritten (Kennenlernen von 30 Minuten, Erkundungsphase, intensive Begleitung, langfristige Begleitung).
+- **[Dein Weg mit Ubunti](https://ubunti.jetzt/start.html)**: Begleitung in Schritten (Kennenlernen von 30 Minuten, Erkundungsphase, intensive Begleitung, langfristige Begleitung).
 - **Schwangerschaft · Verbindung** (DE) / **Pregnancy · Connection** (EN): Verbindung mit dem Kind in der Gebärmutter oder mit dem Wesen, das kommen will, Paket aus 3 Sitzungen nach einem Kennenlerngespräch von 15 Minuten.
 - **Buchungssystem** (`/buchung/`): freie Zeiten aus dem Posteo-Kalender (CalDAV), Buchung mit Bestätigungsmail und iCal-Datei, Absage-Link, Erinnerungsmail, Ratenbegrenzung, anonymisierte IP-Adressen, Löschung vergangener Buchungen nach 30 Tagen.
 - **Qualitätennetzwerk** (`netzwerk.ubunti.jetzt`): eine selbst geschriebene Weltkarte von Menschen und ihren Fähigkeiten, Filter nach Vorname, Ort und Fähigkeit, geheime persönliche Links, Avatar-Upload, Verwaltungsseite, DE und EN.
