@@ -2,7 +2,7 @@
 
 **Builder and creator of digital art of the spiritual worlds and the human psyche to unlock more consciousness in every human being.**
 
-🌐 [ubunti.jetzt](https://ubunti.jetzt) · 𝕏 [@_Ubunti_](https://x.com/_Ubunti_) · [Deutsche Fassung ↓](#deutsch)
+🌐 [ubunti.jetzt](https://ubunti.jetzt) · 𝕏 [@\_Ubunti\_](https://x.com/_Ubunti_) · [Deutsche Fassung ↓](#deutsch)
 
 ## What Ubunti.jetzt is
 
@@ -38,7 +38,7 @@ Ubunti.jetzt is the self-built universe of Ubunti (Matthias): a website, interac
 
 ## Contact
 
-[ubunti.jetzt](https://ubunti.jetzt) · [@_Ubunti_ on X](https://x.com/_Ubunti_) · booking: [ubunti.jetzt/buchung](https://ubunti.jetzt/buchung/)
+[ubunti.jetzt](https://ubunti.jetzt) · [@\_Ubunti\_ on X](https://x.com/_Ubunti_) · booking: [ubunti.jetzt/buchung](https://ubunti.jetzt/buchung/)
 
 ---
 
@@ -47,7 +47,7 @@ Ubunti.jetzt is the self-built universe of Ubunti (Matthias): a website, interac
 
 **Builder und Creator digitaler Art der geistigen Welten und der Psyche des Menschen, um in jedem Menschen mehr Bewusstsein freizusetzen.**
 
-🌐 [ubunti.jetzt](https://ubunti.jetzt) · 𝕏 [@_Ubunti_](https://x.com/_Ubunti_) · [English version ↑](#ubuntijetzt)
+🌐 [ubunti.jetzt](https://ubunti.jetzt) · 𝕏 [@\_Ubunti\_](https://x.com/_Ubunti_) · [English version ↑](#ubuntijetzt)
 
 ## Was Ubunti.jetzt ist
 
@@ -83,4 +83,4 @@ Ubunti.jetzt ist das selbst gebaute Universum von Ubunti (Matthias): eine Websit
 
 ## Kontakt
 
-[ubunti.jetzt](https://ubunti.jetzt) · [@_Ubunti_ auf X](https://x.com/_Ubunti_) · Buchung: [ubunti.jetzt/buchung](https://ubunti.jetzt/buchung/)
+[ubunti.jetzt](https://ubunti.jetzt) · [@\_Ubunti\_ auf X](https://x.com/_Ubunti_) · Buchung: [ubunti.jetzt/buchung](https://ubunti.jetzt/buchung/)
